@@ -1,0 +1,6 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gomma87844/rubber-invisibile/refs/heads/main/rubberinvisibile"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gomma87844/rubber-buco-nero/refs/heads/main/rubberbuconero"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gomma87844/rubber-emote/refs/heads/main/rubberemotes"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gomma87844/adm/refs/heads/main/rubberadm"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gomma87844/tp-tool/refs/heads/main/TP%20TOOL"))()
+loadstring(game:HttpGet("https://scriptblox.com/raw/Infinite-Yield 500"))()
